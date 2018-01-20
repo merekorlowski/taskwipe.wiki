@@ -1,10 +1,15 @@
 ## Team Roles
-Project Manager: Precious Oladotun
-Business Analyst: Karim Ben Hassine
-Quality Assurance Manager: Opeoluwa Eweje
-Build Manager: Mmayen Ewang
-Architect: Merek Orlowski
-Lead Developer: Precious Oladotun, Karim Ben Hassine, Opeoluwa Eweje, Mmayen Ewang, Merek Orlowski
+**Project Manager**: Precious Oladotun
+
+**Business Analyst**: Karim Ben Hassine
+
+**Quality Assurance Manager**: Opeoluwa Eweje
+
+**Build Manager**: Mmayen Ewang
+
+**Architect**: Merek Orlowski
+
+**Lead Developer**: Precious Oladotun, Karim Ben Hassine, Opeoluwa Eweje, Mmayen Ewang, Merek Orlowski
 
 ## Project Milestones
 ### Milestone 0
@@ -24,3 +29,5 @@ At this stage, the Architect (for handling use case models, high level architect
 
 ### Milestone 3
 This milestone is for defining the Demo and Quality Assurance Plan and for the updated version of the Project Status report.
+#### Responsibility
+The Quality Assurance Manager is responsible for delivering this milestone. 
