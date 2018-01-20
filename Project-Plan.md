@@ -30,4 +30,10 @@ At this stage, the Architect (for handling use case models, high level architect
 ### Milestone 3
 This milestone is for defining the Demo and Quality Assurance Plan and for the updated version of the Project Status report.
 #### Responsibility
-The Quality Assurance Manager is responsible for delivering this milestone. 
+The Quality Assurance Manager is responsible for delivering this milestone.
+
+### Milestone 4
+This milestone is for defining the Design Specification template
+#### Responsibility
+The Architect, Quality Assurance Manager and the Project Manager is responsible for delivering this milestone.
+ 
