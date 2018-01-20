@@ -1,0 +1,1 @@
+![](merekorlowski/engineering-outreach/images/use_case_diagram.jpg)
