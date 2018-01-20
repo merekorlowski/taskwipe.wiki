@@ -1,1 +1,1 @@
-![]( engineering-outreach/images/use_case_diagram.png )
+![](https://github.com/merekorlowski/ engineering-outreach/images/use_case_diagram.png)
