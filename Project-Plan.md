@@ -36,4 +36,15 @@ The Quality Assurance Manager is responsible for delivering this milestone.
 This milestone is for defining the Design Specification template
 #### Responsibility
 The Architect, Quality Assurance Manager and the Project Manager is responsible for delivering this milestone.
+
+### Milestone 5
+This milestone is for Beta and Quality Assurance reporting
+#### Responsibility
+The Quality Assurance Manager and the Build Manager is responsible for delivering this milestone.
+
+### Milestone 6
+This milestone is for Deployment and for defining the Final report
+#### Responsibility
+The Build Manager is responsible for delivering this milestone.
+
  
