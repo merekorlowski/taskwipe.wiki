@@ -19,4 +19,9 @@ The system has potential benefits to the society. It helps users register for co
 The system will have a good impact on the user community by allowing them participate in the engineering outreach program.
  
 ### Financial Impact
-There are no financial costs in particular.
+At this point early on in the project, we cannot give exact numbers on how much this project will cost and its financial impact. What we know though, is the different elements that could eventually cost our client money.
+1. The university might need to host this website on the cloud. The university will need to pay for the cloud platform in this case.
+2. The new system will probably be written using different technologies than the current one. Training the IT department that will maintain the new system will cost money and/or time.
+3. If a team of professionals needs to be called to check if the hardware supported by the university can support the deployment of the new system, this will cost money.
+4. This new system will contain information about the items that will need to be purchased in order to run the workshops. The business logic of the code needs to be well implemented in order to not cause any malfunction that could make Engineering Outreach Program lose money (e.g. a bug that causes the system to display that 100 tables need to be bought instead of 10).
+5. The new system will track the time spent by the staff working. Recording or displaying wrong information about the work schedule could have an impact on the employee'S salary for example.
