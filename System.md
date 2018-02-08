@@ -1,4 +1,4 @@
-![](https://github.com/merekorlowski/engineering-outreach/blob/master/images/use_case_diagram.png)
+![](https://github.com/merekorlowski/engineering-outreach/blob/master/images/use_case%20capstone%20-%20Page%201%20(1).png)
 
 ## ACTORS  
 
