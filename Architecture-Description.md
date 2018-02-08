@@ -1,1 +1,1 @@
-![](https://github.com/merekorlowski/engineering-outreach/blob/master/images/deployment_diagram.png)
+![](https://github.com/merekorlowski/engineering-outreach/blob/master/images/architecture.png)![](https://github.com/merekorlowski/engineering-outreach/blob/master/images/deployment_diagram.png)
