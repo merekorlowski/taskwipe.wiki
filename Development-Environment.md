@@ -1,1 +1,18 @@
 ## Dependencies
+* [Node.js LTS version](#https://nodejs.org/en/)
+
+## Client
+### Build
+In the src/client directory, run the following command:
+* `npm run build`
+
+### Run dev server
+In the src/client directory, run the following command:
+* `npm start`  
+This will run the client dev server at http://localhost:3000.
+
+## Server
+### Run the web server
+In the src directory, run the following command:
+* `PORT=3001 npm start`  
+This will run the web server at http://localhost:3001.
