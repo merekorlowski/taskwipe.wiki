@@ -2,6 +2,12 @@
 * [Node.js LTS version](#https://nodejs.org/en/)
 
 ## Client
+### Install Dependencies
+In the src/client directory, run the following command: 
+* `npm install`
+
+This will install all of the dependencies listed in the package.json file.
+
 ### Build
 In the src/client directory, run the following command:
 * `npm run build`
@@ -9,9 +15,16 @@ In the src/client directory, run the following command:
 ### Run dev server
 In the src/client directory, run the following command:
 * `npm start`  
+
 This will run the client dev server at http://localhost:3000.
 
 ## Server
+### Install Dependencies
+In the src directory, run the following command: 
+* `npm install`
+
+This will install all of the dependencies listed in the package.json file.
+
 ### Run the web server
 In the src directory, run the following command:
 * `PORT=3001 npm start`  or
