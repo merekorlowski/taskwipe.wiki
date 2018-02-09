@@ -24,4 +24,4 @@ _**The third tier**_ is the Database . The database is a POSTGRESQL database and
 Note the second and third tier will exist in the uOttawa Environment and ultimately managed by the IT department of the school. Placing the second and third  tier in a uOttawa environment ensures that the existing security standards are followed and access can only be made by an authorized client.
 
 
-![](https://github.com/merekorlowski/engineering-outreach/blob/master/images/architecture.png)![](https://github.com/merekorlowski/engineering-outreach/blob/master/images/deployment_diagram.png)
+![](https://github.com/merekorlowski/engineering-outreach/blob/master/images/architecture.png)![](https://github.com/merekorlowski/engineering-outreach/blob/master/resources/images/deployment_diagram.png)
