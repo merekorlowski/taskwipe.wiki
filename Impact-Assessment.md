@@ -2,7 +2,7 @@
 There are laws and legislations that are applicable when building our system. Some of these are: Confidentiality, Intellectual property, and ownership and protection laws such as copyrights and patents. These legal issues will be taken into consideration when building the system.
 
 ### Standards
-There are various technical standards for software systems. Industry standards will be followed while building the system. In particular, IEEE standards for software development will be strictly followed when building the software system. These IEEE standards consists of :
+There are various technical standards for software systems. Industry standards will be followed while building the system. In particular, IEEE standards for software development will be strictly followed when building the software system. These IEEE standards consists of:
 i) Standards for the system’s project management plans.
 ii) Standards for the system’s software design descriptions.
 iii) Standards for the system’s software quality assurance plans. 
@@ -10,7 +10,7 @@ iv) Standards for the system’s software verification and validation.
 v) Standards for the system’s software testing plans.
 
 ### Liability Issues
-There are a few potential liabilities. The main one is flaws in the system leading to customer dissatisfaction in the process of usingthe system. Several complaints may be reported and this may affect the integrity of the system being built.
+There are a few potential liabilities. The main one is flaws in the system leading to customer dissatisfaction in the process of using the system. Several complaints may be reported and this may affect the integrity of the system being built.
 
 ### Societal Issues
 The system has potential benefits to the society. It makes life easier for the program administrators and employees by providing a platform where they can easily manage tasks.
