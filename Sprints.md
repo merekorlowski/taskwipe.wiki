@@ -23,7 +23,7 @@ The two groups met with Liam Peyton and Frank Bouchard in order to decide the ty
 Based off of the comments received by Liam and the meeting held for the architecture decision, the final project definition was submitted.
 
 ### Base project creation
-A base project was created including a **NodeJS** server and a **ReactJS** client. The application runs both on a dev client server and on a Node server. Click [here]() to view the development process, which includes instructions on installation and running the application. 
+A base project was created including a **NodeJS** server and a **ReactJS** client. The application runs both on a dev client server and on a Node server. Click [here](#https://github.com/merekorlowski/engineering-outreach/wiki/Development-Environment) to view the development environment, which includes instructions on installation and running the application. 
 
 ## Sprint 2
 ### Requirements Meeting
