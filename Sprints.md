@@ -1,12 +1,12 @@
 ## Table of Contents
 1. [Sprint 1](#sprint-1)
-  1. [Initial Project Definition](#initial-project-definition)
-  1. [Architecture Decision](#architecture-decision)
-  1. [Final Project Definition](#final-project-definition)
-  1. [Base Project Creation](#base-project-creation)
+    1. [Initial Project Definition](#initial-project-definition)
+    1. [Architecture Decision](#architecture-decision)
+    1. [Final Project Definition](#final-project-definition)
+    1. [Base Project Creation](#base-project-creation)
 1. [Sprint 2](#sprint-2)
-  1. [Requirements Meeting](#requirements-meeting)
-  1. [User Interface Demos](#user-interface-demos)
+    1. [Requirements Meeting](#requirements-meeting)
+    1. [User Interface Demos](#user-interface-demos)
 
 ## Sprint 1
 ### Initial Project Definition
