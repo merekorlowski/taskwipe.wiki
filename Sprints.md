@@ -1,6 +1,12 @@
 ## Table of Contents
 1. [Sprint 1](#sprint-1)
+  1. [Initial Project Definition](#initial-project-definition)
+  1. [Architecture Decision](#architecture-decision)
+  1. [Final Project Definition](#final-project-definition)
+  1. [Base Project Creation](#base-project-creation)
 1. [Sprint 2](#sprint-2)
+  1. [Requirements Meeting](#requirements-meeting)
+  1. [User Interface Demos](#user-interface-demos)
 
 ## Sprint 1
 ### Initial Project Definition
@@ -22,10 +28,10 @@ The two groups met with Liam Peyton and Frank Bouchard in order to decide the ty
 ### Final Project Definition
 Based off of the comments received by Liam and the meeting held for the architecture decision, the final project definition was submitted.
 
-### Base project creation
+### Base Project Creation
 A base project was created including a **NodeJS** server and a **ReactJS** client. The application runs both on a dev client server and on a Node server. Click [here](https://github.com/merekorlowski/engineering-outreach/wiki/Development-Environment) to view the development environment, which includes instructions on installation and running the application. 
 
 ## Sprint 2
 ### Requirements Meeting
 
-### System Demo V1
+### User Interface Demos
