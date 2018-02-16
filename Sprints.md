@@ -36,3 +36,5 @@ A base project was created including a **NodeJS** server and a **ReactJS** clien
 ### Requirements Meeting
 
 ### User Interface Demos
+
+### Deliver Software Version 1.0
