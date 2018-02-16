@@ -7,7 +7,7 @@
 1. [Sprint 2](#sprint-2)
     1. [Requirements Meeting](#requirements-meeting)
     1. [User Interface Demos](#user-interface-demos)
-    1. [Deliver Software Version 1.0] 
+    1. [Deliver Software Version 1.0](#version-1.0-details)
 
 ## Sprint 1
 ### Initial Project Definition
