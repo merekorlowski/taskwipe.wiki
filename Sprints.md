@@ -33,8 +33,16 @@ Based off of the comments received by Liam and the meeting held for the architec
 A base project was created including a **NodeJS** server and a **ReactJS** client. The application runs both on a dev client server and on a Node server. Click [here](https://github.com/merekorlowski/engineering-outreach/wiki/Development-Environment) to view the development environment, which includes instructions on installation and running the application. 
 
 ## Sprint 2
+
+This sprint is a 3 week sprint scheduled to run from February 12 - March 2nd.
+At the end of this sprint the three items listed below are to be completed and in particular version 1 of the software will be delivered
+
 ### Requirements Meeting
+Meeting to discuss functional and non functional requirements
 
 ### User Interface Demos
+Meeting with customer to show Mockups 
 
 ### Deliver Software Version 1.0
+Software version 1.0 will be a skeletal system with very limited functionality .
+Functionality to de defined *
