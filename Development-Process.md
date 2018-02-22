@@ -2,7 +2,7 @@
 Once requirements are established, they are separated into various tasks and assigned to a developer via the Projects page in the repository.
 
 ### Task -> Coded/Tested
-The task is then coded and tested using unit tests and integration tests.
+The task is then coded and tested using unit tests and integration tests. **IMPORTANT:** Please test the new code by merging your local  branch with the latest code from the master branch.
 
 ### Pull Request / Code Review
 Once the code has been fully tested, a pull request is made and a developer is selected to perform the code review.
