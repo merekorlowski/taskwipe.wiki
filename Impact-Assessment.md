@@ -1,13 +1,9 @@
 ### Legal Issues
-There are laws and legislations that are applicable when building our system. Some of these are: Confidentiality, Intellectual property, and ownership and protection laws such as copyrights and patents. These legal issues will be taken into consideration when building the system.
+There are laws and legislations set by the university, that are applicable when building our system. Some of these are: Confidentiality, Intellectual property, and ownership and protection laws such as copyrights and patents. These legal issues will be taken into consideration when building the system.
 
 ### Standards
-There are various technical standards for software systems. Industry standards will be followed while building the system. In particular, IEEE standards for software development will be strictly followed when building the software system. These IEEE standards consists of:
-i) Standards for the system’s project management plans.
-ii) Standards for the system’s software design descriptions.
-iii) Standards for the system’s software quality assurance plans. 
-iv) Standards for the system’s software verification and validation.
-v) Standards for the system’s software testing plans.
+There are various technical standards for software systems. Industry standards will be followed while building the system. 
+In particular, the focus will be on code construction, peer reviews of every code submitted, testing and more testing, in order to maintain high standards when building our system. Also, inline code documentation will be enforced, to ensure readability of the code.
 
 ### Liability Issues
 There are a few potential liabilities. The main one is flaws in the system leading to customer dissatisfaction in the process of using the system. Several complaints may be reported and this may affect the integrity of the system being built.
