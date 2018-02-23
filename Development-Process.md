@@ -10,3 +10,7 @@ Once the code has been fully tested, a pull request is made and a developer is s
 ### Merge
 Once the code has been fully reviewed by all members, it is either accepted or declined. If accepted, the code is merged to master and the task is sent to the Done column in the projects page, otherwise it is reassigned to the developer.
 
+
+P.S
+### Inline Code Documentation
+All code to be pushed must have a descriptive comment on what the class is about, at the beginning of each class file. Inline documentation should also be employed as well.  
