@@ -1,8 +1,3 @@
-## Users
-### Administrator
-### Regular
-### Instructor
-
 ## Functional
 ### Regular
 1. The system shall allow a user to create an idea with a title and a description.
