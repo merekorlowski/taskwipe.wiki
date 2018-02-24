@@ -27,3 +27,10 @@
 1. The system shall allow an administrator to view all projects in the system.
 
 ## Non-functional
+### Usability
+
+
+### Security
+1. The system shall secure a user's password using a hashing algorithm.
+
+### Performance
