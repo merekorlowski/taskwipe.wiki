@@ -4,7 +4,7 @@ The architecture of the system will be separated into three tiers as shown in th
 
 ***
 
-**_The top tier_** is the client application which for the purpose of this project will be a web application designed using JavaScript , HTML5 and CSS3. This tier is the only one end users will be able to directly interact with through the user interface.
+**_The top tier_** is the client application which for the purpose of this project will be a web application designed using the React JavaScript framework, HTML5 and CSS3. This tier is the only one end users will be able to directly interact with through the user interface.
 
 ***
 
