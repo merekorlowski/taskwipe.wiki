@@ -1,5 +1,5 @@
 ## Welcome to the taskwipe wiki!
-The taskwipe App is a Software Engineering Capstone Project by : 
+The taskwipe App is a Software Engineering Capstone Project by: 
 
 #### Karim Ben Hassine
 Email: kbenh016@uottawa.ca  
