@@ -18,7 +18,7 @@ In the src/client directory, run the following command:
 
 This will run the client dev server at http://localhost:3000.
 
-## Server
+## Web Server
 ### Install Dependencies
 In the src directory, run the following command: 
 * `npm install`
