@@ -1,6 +1,6 @@
 ## 1 Functional
-**1.1** The system shall grant access to users with a valid username and password.  
-**1.2** The system shall deny access to users with an invalid username and password.  
+**1.1** The system shall grant access to users with a valid email and password.  
+**1.2** The system shall deny access to users with an invalid email and password.  
 **1.3** The system shall allow a user to create a project by specifying a id, title and description.  
 **1.4** The system shall allow a user to create a task by specifying a id,  title, a priority level, assignee and an associated project.  
 **1.5** The system shall allow a user to modify a task.  
@@ -37,6 +37,7 @@
 **2.3.1.7** The system shall be flexible and efficient.  
 **2.3.1.8** The system shall only display relevant information.  
 **2.3.1.8** The system shall help users recognize and recover from error.  
+**2.3.2** The system shall allow a user to perform 80% of the tasks in 3 clicks or less.  
 
 ### 2.4 Security
 **2.4.1** The system shall prevent unauthorized access to data.  
