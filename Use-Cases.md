@@ -34,7 +34,9 @@ a. Create task : This use case is performed by an Administrator to create a new 
 
 b. Assign Task to Employee(s) : This use case is performed by an Administrator to assign an existing or new task to an employee 
 
-c. Edit Task : This use case can be performed by an Administrator  to modify an existing task or add more detail.
+c. Edit Task : This use case can be performed by an Administrator to modify an existing task or add more detail.
+
+d. Delete Task: This use case can be performed by an Administrator to delete an existing task.
 ***
 
 Main Use Case 3 : Manage Employee
@@ -50,3 +52,25 @@ b. Remove Employee from Task: This use case is executed by an Administrator to r
 c. View Employee List : This use case is executed by an Administrator to see a list of all employees
 
 d. Change Employee Role : This use case is executed by an Administrator to change an Employee to Administrator or vice versa 
+***
+
+Main Use Case 4 : Manage Project
+***
+This use case deals with activities related to managing a project 
+
+Sub Cases
+a. Create Project: This use case is performed by an employee or an Administrator to create a new project
+
+b. Add Task to Project: This use case is performed by an employee or an Administrator to add a task to a project
+
+c. Edit Project: This use case can be performed by an employee or Administrator to modify an existing project or add more detail.
+
+d. Delete Task: This use case can be performed by an employee or Administrator to delete an existing project.
+***
+
+
+Main Use Case 5 : Manage Schedule
+***
+This use case deals with activities related to managing the Schedule/Calender
+
+Sub Cases
