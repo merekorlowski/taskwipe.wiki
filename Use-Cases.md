@@ -1,4 +1,4 @@
-![](taskwipe/resources/images/UseCase-3.png)
+![](https://github.com/merekorlowski/taskwipe/blob/dev/resources/images/UseCase-3.png)
 ## ACTORS  
 
 1. Employee : This represents a user who can be assigned tasks / workshops by an adminsitrator 
