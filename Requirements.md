@@ -91,7 +91,7 @@ This is primarily concerned with ensuring that users presenting valid credential
 
 ### 3.5 Scalability
 #### 3.5.1 Design Point of View
-In order to ensure that the system can scale when under too much load, a load balancer will be used to create a new node when the CPU becomes too high. Also, the same API endpoints will be called from the different types of clients (i.e. desktop, mobile). This will allow more flexibility when introducing new types of devices or when modifying how the APIs handle the requests.
+In order to ensure that the system can scale when under too much load, a load balancer will be used to create a new node when the CPU becomes too high. Also, the same API endpoints will be called from the different types of clients (i.e. desktop, mobile). This will allow more flexibility when introducing new types of devices or when modifying how the APIs handle the requests. Another design principle to be used is modularity. This will reduce the amount of changes needed to the code when configuring the server to handle more users.
 
 #### 3.5.2 Testing Point of View
 
