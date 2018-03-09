@@ -153,7 +153,7 @@
 
 ## 3 Managing a Task
 
-### Add Time Log
+### 3.1 Add Time Log
 **Actor:** User  
 **Precondition:** The user is logged in and on the tasks page.  
 **Requirements Covered:** 1.7  
@@ -190,7 +190,7 @@
 }
 ```
 
-### View Task Activity in Weekly Calendar
+### 3.2 View Task Activity in Weekly Calendar
 **Actor:** User  
 **Precondition:** The user is logged in and on the tasks page and has at least 1 time log linked to a task.  
 **Requirements Covered:** 1.8  
@@ -198,7 +198,7 @@
 1. The user clicks the activity navigation link.  
 2. The system displays the different time logs for the current user's activity.  
 
-### Add comment to task
+### 3.3 Add comment to task
 **Actor:** User  
 **Precondition:** The user is logged in and on the tasks page and has at least 1 task.  
 **Requirements Covered:** 1.10  
