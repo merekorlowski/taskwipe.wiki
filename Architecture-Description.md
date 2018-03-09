@@ -2,6 +2,10 @@
 
 The architecture of the system will be separated into 4 tiers as shown in the diagram below.
 
+### Production Architecture
+
+![Production Architecture](https://github.com/merekorlowski/taskwipe/blob/master/resources/images/production_architecture.png)
+
 ***
 
 **_The top tier_** is the client application which for the purpose of this project will be a web application designed using the React JavaScript framework, HTML5 and CSS3. This front end application will be hosted using a Node (Express) Web server. This tier is the only one end users will be able to directly interact with through the user interface.
@@ -29,6 +33,25 @@ The architecture of the system will be separated into 4 tiers as shown in the di
 
 Note the second, third and fourth tiers will exist in the uOttawa Environment and will ultimately be managed by the IT department of the faculty. Placing the second and third  tier in a uOttawa environment ensures that the existing security standards are followed and access can only be made by an authorized client.
 
+### Temporary Development Architecture
 
-![](https://github.com/merekorlowski/taskwipe/blob/master/resources/images/production_architecture.png)
-![](https://github.com/merekorlowski/taskwipe/blob/master/resources/images/temporary_development_architecture.png)
+![Temporary Development Architecture](https://github.com/merekorlowski/taskwipe/blob/master/resources/images/temporary_development_architecture.png)
+
+***
+
+**_The top tier_** is the client application which for the purpose of this project will be a web application designed using the React JavaScript framework, HTML5 and CSS3. This front end application will be hosted using a Node (Express) Web server. This tier is the only one end users will be able to directly interact with through the user interface.
+
+***
+
+**_The second tier_** is an Express RESTful Web service that will manage all requests initiated by an end user or through the top tier or requests made by the application "controller". Depending on the request, a web service method will either: 
+1. **GET:** Retrieve data from the database, manipulate the data and send it back to the client as a JSON (JavaScript Object Notation).
+2. **POST:** Save a new element in the database. 
+3. **PUT:** Update an element in the database. 
+4. **DELETE:** Delete an element from the database. 
+
+
+***
+
+**_The third tier_** is the Database. The database is a PostgreSQL database and will store all data relevant to the system.
+
+***
