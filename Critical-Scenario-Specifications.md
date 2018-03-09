@@ -144,91 +144,89 @@
 
 **Postcondition:** The user is presented with the form to fill out.  
 
-Alternative Sequence 2 :
-A user clicks on the <<create project>> button
-The system displays a form for the user to fill
-The user decides not to fill the form and clicks the <<cancel>> button attached to the form
+**Alternative Sequence 2:**  
+1. The user clicks the "create project" button.  
+2. The system displays a form for the user to fill with the following inputs: "title", "description".  
+3. The user decides not to fill the form and clicks the "cancel" button attached to the form.  
 
-PostCondition : The user is taken back to the Projects page. 
+**Postcondition:** The user is taken back to the Projects page.  
 
+## 3 Managing a Task
 
-Critical Scenario 3 : Managing a Task
-Add time log
+### Add Time Log
+**Actor:** User  
+**Precondition:** The user is logged in and on the tasks page.  
+**Requirements Covered:** 1.7  
+**Sequence:**  
+1. The user clicks on a task from the list.  
+2. The system displays information about the task.  
+3. The user clicks the "Add time log" button.  
+4. The system opens a pop-up form with the fields "start time" and "end time".  
+5. The user fills the form and clicks the "Add time log" button.  
 
-Actor: User
-
-PreCondition : A user is logged in and on the tasks page.
-
-Requirements Covered  : 1.7
-
-Sequence :
-A user clicks on a task from the list.
-The system displays information about the task.
-The user clicks on the arrow next to <<Time logs>> to expand the list of time logs.
-The user clicks on the button <<Add time log>>.
-The system opens a pop-up form with the fields start time and end time.
-The user fills the form and clicks the button <<Add time log>>.
-
-Post condition: The time log list in the task contains a new time log. 
-
-Test data:
+**Test data:**  
+```json
 {
-time_log:
- {
- “startTime”: “2018-03-08T11:00”,
-  “endTime”: “2018-03-08T12:00”
- }
+  "timeLog": {
+    "startTime": "2018-03-08T11:00",
+    "endTime": "2018-03-08T12:00"
+  }
 }
+```
 
-Alternate sequence:
-The user inputs an invalid start time or end time.
-The system displays an error message.
+**Postcondition:** The time log list in the task contains a new time log.  
 
-Test data:
+**Alternate sequence:**  
+1. The user inputs an invalid "start time" or "end time".
+2. The system displays an error message on the form.
+
+**Test data:**  
+```json
 {
-“time_log”:
- {
- “startTime”: “”,
-  “endTime”: “2018-03-08T12:00”
- }
+  "timeLog": {
+    "startTime": "",
+    "endTime": "2018-03-08T12:00"
+  }
 }
-View task activity in weekly calendar
+```
 
-Actor: User
+### View Task Activity in Weekly Calendar
+**Actor:** User  
+**Precondition:** The user is logged in and on the tasks page and has at least 1 time log linked to a task.  
+**Requirements Covered:** 1.8  
+**Sequence:**  
+1. The user clicks the activity navigation link.  
+2. The system displays the different time logs for the current user's activity.  
 
-PreCondition : A user is logged in and on the tasks page and has at least 1 time log linked to a task.
+### Add comment to task
+**Actor:** User  
+**Precondition:** The user is logged in and on the tasks page and has at least 1 task.  
+**Requirements Covered:** 1.10  
+**Sequence:**  
+1. The user clicks on a task.  
+2. The system expands the task displaying its properties.  
+3. The user clicks the "Add comment"" button.  
+4. The system displays a pop-up form with a text area.  
+5. The user inputs a comment and clicks the "Add comment"" button.  
 
-Requirements Covered: 1.8
+**Test data:**  
 
-Sequence :
-A user clicks the activity navigation link.
-The system displays the different time logs for the current user’s activity.
-Add comment to task
-
-Actor: User
-
-PreCondition : A user is logged in and on the tasks page and has at least 1 task.
-
-Requirements Covered: 1.10
-
-Sequence :
-The user clicks on a task.
-The system expands the task displaying its properties.
-The user clicks on the <<Add a comment>> button.
-The system displays a pop-up form with a textbox.
-The user inputs a comment and clicks the <<Add a comment>> button. 
-
-Post condition: A new comment is added to the comments list of the task.
-
+```json
 {
-  “comment”: “Continue working on this task.”
+  "comment": "More work to be done on this task."
 }
+```
 
+**Post condition:** A new comment is added to the comments list of the task.  
 
-Alternate sequence:
-The user clicks the <<Add a comment>> button without inputting a comment.
-The system displays an error message.
+**Alternate sequence:**  
+1. The user clicks the "Add comment" button without inputting a comment.
+2. The system displays an error message on the form.
 
+**Test data:**  
+
+```json
 {
-  “comment”: “”
+  "comment": ""
 }
+```
