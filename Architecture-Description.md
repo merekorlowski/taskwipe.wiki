@@ -30,5 +30,4 @@ The architecture of the system will be separated into 4 tiers as shown in the di
 Note the second, third and fourth tiers will exist in the uOttawa Environment and will ultimately be managed by the IT department of the faculty. Placing the second and third  tier in a uOttawa environment ensures that the existing security standards are followed and access can only be made by an authorized client.
 
 
-![](https://github.com/merekorlowski/engineering-outreach/blob/master/resources/images/architecture.png)
-![](https://github.com/merekorlowski/engineering-outreach/blob/master/resources/images/deployment_diagram.png)
+![]()
