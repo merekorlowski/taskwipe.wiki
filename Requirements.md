@@ -20,7 +20,7 @@
 
 ## 2 Non-functional
 ### 2.1 Performance
-**2.2.1** The system shall load 98% of requests in less than 3 seconds.
+**2.2.1** The system shall load 95% of requests in less than 3 seconds.
 
 ### 2.2 Reliability and Availability
 **2.2.1** The system shall be available 98% of the time.  
