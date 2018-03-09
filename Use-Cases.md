@@ -1,60 +1,60 @@
 ![](https://github.com/merekorlowski/taskwipe/blob/dev/resources/images/UseCase-3.png)
 ## ACTORS  
 
-1. Employee : This represents a user who can be assigned tasks / workshops by an adminsitrator 
+1. Regular user (Employee): This represents a user who can be assigned tasks/workshops by an administrator 
 
-2. Administrator : This represents a user who is a program manager / coordinator and manages assignments.
+2. Administrator(user with specific privileges): This represents a user who is a program manager/coordinator and has the privileges to manage tasks or employees working on tasks and projects.
 
-Note : Database Access is strictly internal to the application so no external actors are required and any web service requests to the database will be initiated by either an Employee or Administrator 
+Note: Database Access is strictly internal to the application so no external actors are required and any web service requests to the database will be initiated by either an Employee or Administrator 
 
 
 
 ## USE CASES 
 
-Main Use Case 1 : Manage Task
+Main Use Case 1: Manage Task
 ***
 This use case deals with activities related to task management
 
-Sub Cases
+SubvCases
 
-a. View Task : This use case can be performed by an Employee and Administrator to view an existing task
+a. View Task: This use case can be performed by an Employee and Administrator to view an existing task
 
-b. Update Task Status : This use case is performed by an Employee to make changes to the status of the task s/he is assigned
+b. Update Task Status: This use case is performed by an Employee to make changes to the status of the task s/he is assigned
 
-c. View Task Status : This use case can be performed by an Employee and Administrator to quickly view the status of a task.
+c. View Task Status: This use case can be performed by an Employee and Administrator to quickly view the status of a task.
 ***
 
-Main Use Case 2 : Manage Task(Restricted to user privileges)
+Main Use Case 2: Manage Task(Restricted to user privileges)
 ***
 This use case deals with activities related to task management but restricted to user with privileges 
 
 Sub Cases
 
-a. Create task : This use case is performed by an Administrator to create a new task
+a. Create task: This use case is performed by an Administrator to create a new task
 
-b. Assign Task to Employee(s) : This use case is performed by an Administrator to assign an existing or new task to an employee 
+b. Assign Task to Employee(s): This use case is performed by an Administrator to assign an existing or new task to an employee 
 
 c. Edit Task : This use case can be performed by an Administrator to modify an existing task or add more detail.
 
 d. Delete Task: This use case can be performed by an Administrator to delete an existing task.
 ***
 
-Main Use Case 3 : Manage Employee
+Main Use Case 3: Manage Employee
 ***
 This use case deals with activities related to managing an employee 
 
 Sub Cases
 
-a. View Employee Schedule/Calender : This use case is executed by an Administrator to see an employee’s calendar(Schedule) which will include any tasks they’ve been assigned in that time frame and the status.
+a. View Employee Schedule/ Calender: This use case is executed by an Administrator to see an employee’s calendar(Schedule) which will include any tasks they’ve been assigned in that time frame and the status.
 
 b. Remove Employee from Task: This use case is executed by an Administrator to remove an existing employee from a task 
 
-c. View Employee List : This use case is executed by an Administrator to see a list of all employees
+c. View Employee List: This use case is executed by an Administrator to see a list of all employees
 
-d. Change Employee Role : This use case is executed by an Administrator to change an Employee to Administrator or vice versa 
+d. Change Employee Role: This use case is executed by an Administrator to change an Employee to Administrator or vice versa 
 ***
 
-Main Use Case 4 : Manage Project
+Main Use Case 4: Manage Project
 ***
 This use case deals with activities related to managing a project 
 
@@ -70,9 +70,9 @@ d. Delete Task: This use case can be performed by an employee or Administrator t
 ***
 
 
-Main Use Case 5 : Manage Schedule
+Main Use Case 5: Manage Schedule
 ***
-This use case deals with activities related to managing the Schedule/Calender
+This use case deals with activities related to managing the Schedule/Calendar
 
 Sub Cases
 
