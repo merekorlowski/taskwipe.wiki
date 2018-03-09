@@ -43,13 +43,10 @@ This use case deals with activities related to managing an employee
 
 Sub Cases
 
-a. View Employee Calendar : This use case is executed by an Administrator to see an employee’s calendar which will include any tasks they’ve 
-been assigned in that time frame and the status.
+a. View Employee Schedule/Calender : This use case is executed by an Administrator to see an employee’s calendar(Schedule) which will include any tasks they’ve been assigned in that time frame and the status.
 
-b. Create Employee : This use case is executed by an Administrator to create and add a new employee to the system
+b. Remove Employee from Task: This use case is executed by an Administrator to remove an existing employee from a task 
 
-c. Remove Employee : This use case is executed by an Administrator to remove an existing employee from the system 
+c. View Employee List : This use case is executed by an Administrator to see a list of all employees
 
-d. View Employee List : This use case is executed by an Administrator to see a list of all employees
-
-e. Change Employee Role : This use case is executed by an Administrator to change an Employee to Administrator or vice versa 
+d. Change Employee Role : This use case is executed by an Administrator to change an Employee to Administrator or vice versa 
