@@ -59,6 +59,7 @@ Main Use Case 4 : Manage Project
 This use case deals with activities related to managing a project 
 
 Sub Cases
+
 a. Create Project: This use case is performed by an employee or an Administrator to create a new project
 
 b. Add Task to Project: This use case is performed by an employee or an Administrator to add a task to a project
@@ -74,3 +75,7 @@ Main Use Case 5 : Manage Schedule
 This use case deals with activities related to managing the Schedule/Calender
 
 Sub Cases
+
+a.View Schedule: This use case can be performed by an Employee and Administrator and displays a calendar view of the schedules for all existing tasks.
+
+b. Update Schedule: This use case is performed by an Employee and Administrator to make changes to the schedule.
