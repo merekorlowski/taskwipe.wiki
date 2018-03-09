@@ -20,11 +20,11 @@
 
 ## 2 Non-functional
 ### 2.1 Performance
-**2.1.1** The response time shall be under 10 seconds  * when data upload is involved e.g creating and storing of a task.  
-**2.2.2** The response time shall be under 5 seconds *  when data download is involved e.g retrieving a task. 
+**2.2.1** The system shall load 98% of requests in less than 3 seconds.
 
 ### 2.2 Reliability and Availability
-**2.2.1** The system shall be available 98% of the time.
+**2.2.1** The system shall be available 98% of the time.  
+**2.2.2** The system shall revert to a previous commit when the it is down in production.  
 
 ### 2.3 Usability
 **2.3.1** User interface shall be intuitive, effective and designed in line with Nielsen’s heuristics:  
@@ -40,14 +40,16 @@
 
 ### 2.4 Security
 **2.4.1** The system shall prevent unauthorized access to data.  
-**2.4.2** The system shall be accessed only through the University of Ottawa Virtual Private Network.  
+**2.4.2** The system shall be accessed only through the University of Ottawa Virtual Private Network (VPN).  
 **2.4.3** The system shall allow user passwords to be stored in a hashed format.  
 **2.4.4** The system shall only accept passwords that contain both letters and numbers.  
-**2.4.5** The system shall only accept passwords with a minimum number of characters of 5 characters.  
+**2.4.5** The system shall only accept passwords with a minimum of 5 characters.  
+**2.4.6** The system shall encrypt the communication between servers by using an HTTPS connection.   
 
 ### 2.5 Scalability
-**2.5.1** The system shall ensure load scalability when modifying, adding, or removing tasks, to accommodate changing load.  
+**2.5.1** The system shall ensure load scalability when modifying, adding, or removing tasks, to accommodate changing the load.  
 **2.5.2** The system shall allow minimal effort from users when adding new tasks or functionality.  
+**2.5.3** The system shall use a load balancer to create a new node when the load is too high.  
 
 ### 2.6 Data Integrity
 **2.6.1** The system shall present accurate and consistent data.  
