@@ -16,7 +16,11 @@ In the src/client directory, run the following command:
 In the src/client directory, run the following command:
 * `npm start`  
 
-This will run the client dev server at http://localhost:3000.
+This will run the client dev server at http://localhost:3000.  
+
+### Run unit tests
+In the src/client directory, run the following command:
+* `npm run test`  
 
 ## Web Server
 ### Install Dependencies
