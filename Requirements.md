@@ -85,9 +85,9 @@ For the purpose of usability testing, a scorecard system will be used. We will a
 In order to ensure security, user requests will be validated on both the client and the server side. Also, user passwords will be hashed before being sent to the server and the database. In the future, HTTPS will be used when communicating with the production server to protect the transmission of data.
 
 #### 3.4.2 Testing Point of View
-This is primarily concerned with ensuring that users presenting valid credentials are able to access the system and unauthorized access is strictly prohibited. To test this we will: 
-    * have a user with valid credentials attempt to access the system 
-    * have a user with invalid credentials attempt to access 
+This is primarily concerned with ensuring that users presenting valid credentials are able to access the system and unauthorized access is strictly prohibited. To test this we will:  
+    * have a user with valid credentials attempt to access the system  
+    * have a user with invalid credentials attempt to access  
 
 ### 3.5 Scalability
 #### 3.5.1 Design Point of View
