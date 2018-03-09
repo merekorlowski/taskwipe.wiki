@@ -24,35 +24,35 @@
 **2.2.2** The response time shall be under 5 seconds *  when data download is involved e.g retrieving a task. 
 
 ### 2.2 Reliability and Availability
-2.2.1 The system shall be available 98% of the time.
+**2.2.1** The system shall be available 98% of the time.
 
 ### 2.3 Usability
-2.3.1 User interface shall be intuitive, effective and designed in line with Nielsen’s heuristics:  
-2.3.1.1 The system shall keep users informed.  
-2.3.1.2 The system shall use concepts and phrases familiar to users.  
-2.3.1.3 The system shall support user changes (undo / redo / modifications).  
-2.3.1.4 The system shall be consistent across views regarding phrases, icons and actions.  
-2.3.1.5 The system interface shall be designed to prevent / minimize human error.  
-2.3.1.6 The system shall be in line with recognition rather than recall.  
-2.3.1.7 The system shall be flexible and efficient.  
-2.3.1.8 The system shall only display relevant information.  
-2.3.1.8 The system shall help users recognize and recover from error.  
+**2.3.1** User interface shall be intuitive, effective and designed in line with Nielsen’s heuristics:  
+**2.3.1.1** The system shall keep users informed.  
+**2.3.1.2** The system shall use concepts and phrases familiar to users.  
+**2.3.1.3** The system shall support user changes (undo / redo / modifications).  
+**2.3.1.4** The system shall be consistent across views regarding phrases, icons and actions.  
+**2.3.1.5** The system interface shall be designed to prevent / minimize human error.  
+**2.3.1.6** The system shall be in line with recognition rather than recall.  
+**2.3.1.7** The system shall be flexible and efficient.  
+**2.3.1.8** The system shall only display relevant information.  
+**2.3.1.8** The system shall help users recognize and recover from error.  
 
 ### 2.4 Security
-2.4.1 The system shall prevent unauthorized access to data.  
-2.4.2 The system shall be accessed only through the University of Ottawa Virtual Private Network.  
-2.4.3 The system shall allow user passwords to be stored in a hashed format.  
-2.4.4 The system shall only accept passwords that contain both letters and numbers.  
-2.4.5 The system shall only accept passwords with a minimum number of characters of 5 characters.  
+**2.4.1** The system shall prevent unauthorized access to data.  
+**2.4.2** The system shall be accessed only through the University of Ottawa Virtual Private Network.  
+**2.4.3** The system shall allow user passwords to be stored in a hashed format.  
+**2.4.4** The system shall only accept passwords that contain both letters and numbers.  
+**2.4.5** The system shall only accept passwords with a minimum number of characters of 5 characters.  
 
 ### 2.5 Scalability
-2.5.1 The system shall ensure load scalability when modifying, adding, or removing tasks, to accommodate changing load.  
-2.5.2 The system shall allow minimal effort from users when adding new tasks or functionality.  
+**2.5.1** The system shall ensure load scalability when modifying, adding, or removing tasks, to accommodate changing load.  
+**2.5.2** The system shall allow minimal effort from users when adding new tasks or functionality.  
 
 ### 2.6 Data Integrity
-2.6.1 The system shall present accurate and consistent data.  
-2.6.2 The system shall ensure the validation of data inputs.  
-2.6.3 The system shall ensure the storage of data as intended and upon later retrieval, ensure the data is the same as it was when it was originally recorded.
+**2.6.1** The system shall present accurate and consistent data.  
+**2.6.2** The system shall ensure the validation of data inputs.  
+**2.6.3** The system shall ensure the storage of data as intended and upon later retrieval, ensure the data is the same as it was when it was originally recorded.
 
 ## 3 Design and Testing Point of View
 ### 3.1 Performance
