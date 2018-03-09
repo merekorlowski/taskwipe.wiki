@@ -20,18 +20,24 @@ Sub Cases
 a. View Task : This use case can be performed by an Employee and Administrator to view an existing task
 
 b. Update Task Status : This use case is performed by an Employee to make changes to the status of the task s/he is assigned
- 
-c. Create task : This use case is performed by an Administrator to create a new task
 
-d. Assign Task to Employee(s) : This use case is performed by an Administrator to assign an existing or new task to an employee 
-
-e. Edit Task : This use case can be performed by an Administrator and Employee to modify an existing task or add more detail.
-
-f. View Task Status : This use case can be performed by an Employee and Administrator to quickly view the status of a task.
-
+c. View Task Status : This use case can be performed by an Employee and Administrator to quickly view the status of a task.
 ***
 
-Main Use Case 2 : Manage Employee
+Main Use Case 2 : Manage Task(Restricted to user privileges)
+***
+This use case deals with activities related to task management but restricted to user with privileges 
+
+Sub Cases
+
+a. Create task : This use case is performed by an Administrator to create a new task
+
+b. Assign Task to Employee(s) : This use case is performed by an Administrator to assign an existing or new task to an employee 
+
+c. Edit Task : This use case can be performed by an Administrator  to modify an existing task or add more detail.
+***
+
+Main Use Case 3 : Manage Employee
 ***
 This use case deals with activities related to managing an employee 
 
