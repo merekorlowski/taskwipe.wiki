@@ -70,7 +70,7 @@ b. Add Task to Project: This use case is performed by an employee or an Administ
 
 c. Edit Project: This use case can be performed by an employee or Administrator to modify an existing project or add more detail.
 
-d. Delete Task: This use case can be performed by an employee or Administrator to delete an existing project.
+d. Delete Project: This use case can be performed by an employee or Administrator to delete an existing project.
 ***
 
 
