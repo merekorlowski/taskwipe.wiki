@@ -54,5 +54,49 @@
 2.6.2 The system shall ensure the validation of data inputs.  
 2.6.3 The system shall ensure the storage of data as intended and upon later retrieval, ensure the data is the same as it was when it was originally recorded.
 
-#### Design Point of View
+## 3 Design and Testing Point of View
+### 3.1 Performance
+
+#### 3.1.1 Design Point of View
 From a design point of view, the performance of the system will be optimized by minimizing code complexity, and by ensuring the efficiency of SQL queries.
+
+#### 3.1.2 Testing Point of View
+The aim of this test is to ensure stability and responsiveness of the system with varying amount of load which in this case is defined by the number of active users and number of API requests in a specified time frame. To simulate this, we will be using a framework for testing known as Artillery. Artillery provides us with a load testing toolkit which we can use to exercise the various methods. The results will provide us with an analysis of the system with regards to stability and responsiveness. As an example , we can use Artillery to simulate 2 users simultaneously requesting their activity calendar and N users simultaneously requesting their activity calendar. By comparing the resulting time taken from these two scenarios we can determine how well the system performs under load.
+
+**Note:** N in this case is this the maximum number of users the system is designed to simultaneously accommodate (roughly 100). 
+
+
+### 3.2 Reliability and Availability
+#### 3.2.1 Design Point of View
+In order to ensure that the system is reliable, if ever there is a bug in production, the code will be reverted back to the previous Git commit. Also, for a pull request to be merged into master, the code must first pass all unit, integration, web flow and load tests.
+
+#### 3.2.2 Testing Point of View
+This requirement will be met by using load testing (in particular related to stress / yield point) and regression testing. In a stress test we continually increase the load applied to the system past the predetermined limit it was designed to handle. The point at which failure occurs is known as the yield point. Knowing the yield point allows us to determine how reliable the system is. We will also be carrying out regression testing to ensure that new features or modifications do not cause malfunction(s) in the existing software.
+
+### 3.3 Usability
+#### 3.3.1 Design Point of View
+In order to ensure a good usability of the system, the interface of the application will be designed using a simple consistent layout and style and few clicks to perform a task or view information.
+
+#### 3.3.2 Testing Point of View
+For the purpose of usability testing, a scorecard system will be used. We will ask evaluators(these could be stakeholders or even friends / colleagues) to undergo the critical scenarios outlined above. Upon completion they will be given a score card comprising of the 10 heuristics principles as outlined above and an option to grade how well the system satisfies the principle. The lowest possible score will be 1 and the highest possible score will be 5. Feedback will be obtained for any principle for which the system scores less than a 4 and appropriate changes will be made. 
+
+### 3.4 Security
+#### 3.4.1 Design Point of View
+In order to ensure security, user requests will be validated on both the client and the server side. Also, user passwords will be hashed before being sent to the server and the database. In the future, HTTPS will be used when communicating with the production server to protect the transmission of data.
+
+#### 3.4.2 Testing Point of View
+This is primarily concerned with ensuring that users presenting valid credentials are able to access the system and unauthorized access is strictly prohibited. To test this we will : 
+have a user with valid credentials attempt to access the system 
+have a user with invalid credentials attempt to access 
+
+### 3.5 Scalability
+#### 3.5.1 Design Point of View
+
+#### 3.5.2 Testing Point of View
+
+### 3.6 Data Integrity
+#### 3.6.1 Design Point of View
+In order to ensure data integrity, all user input will be fully validated before being sent to the server. This will be handled by the pages controller. Once the data reaches the server, it will once again be validated to ensure that there is no corruption during communication. 
+
+#### 3.6.2 Testing Point of View
+The testing plan for this requirement is ensuring users input data corresponds to the retrieved data from the database at all times. Also, validation of data inputs to the system will be tested. Data values which will be stored in the database, will passed as a parameter to the test cases. The test cases will check for the correctness of these data by comparing the stored data with the passed parameters.
