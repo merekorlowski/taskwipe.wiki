@@ -42,7 +42,7 @@
 **Precondition:** A user is logged in and on the Tasks Page with an existing project already created.  
 **Note:** If in the scenario an existing project has not been created, the user must first complete the sequence described in [Creating a Project](#creating-a-project) below.  
 
-**Requirements Covered:** 1.3, 1.4  
+**Requirements Covered:** 1.3, 1.4, 1.5, 1.6  
 **Sequence:**  
 1. The user clicks on the "create task" button.  
 2. The system displays a form for the user to fill with the following inputs: "title", "priority level" and "associated project".  
@@ -102,7 +102,7 @@
 ### Creating a Project
 **Actor:** User  
 **Precondition:** The user is logged in and on the Projects Page.   
-**Requirements Covered:** 1.3  
+**Requirements Covered:** 1.3, 1.4    
 **Sequence:**  
 1. The user clicks the "create project" button.  
 2. The system displays a form for the user to fill with the following inputs: "title", "description".  
@@ -157,7 +157,7 @@
 ### 3.1 Add Time Log
 **Actor:** User  
 **Precondition:** The user is logged in and on the tasks page.  
-**Requirements Covered:** 1.7  
+**Requirements Covered:** 1.10, 1.11  
 **Sequence:**  
 1. The user clicks on a task from the list.  
 2. The system displays information about the task.  
@@ -194,7 +194,7 @@
 ### 3.2 View Task Activity in Weekly Calendar
 **Actor:** User  
 **Precondition:** The user is logged in and on the tasks page and has at least 1 time log linked to a task.  
-**Requirements Covered:** 1.8  
+**Requirements Covered:** 1.12  
 **Sequence:**  
 1. The user clicks the activity navigation link.  
 2. The system displays the different time logs for the current user's activity.  
@@ -202,7 +202,7 @@
 ### 3.3 Add comment to task
 **Actor:** User  
 **Precondition:** The user is logged in and on the tasks page and has at least 1 task.  
-**Requirements Covered:** 1.10  
+**Requirements Covered:** 1.14, 1.15  
 **Sequence:**  
 1. The user clicks on a task.  
 2. The system expands the task displaying its properties.  
