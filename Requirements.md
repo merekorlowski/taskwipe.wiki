@@ -1,5 +1,5 @@
 ## 1 Functional
-**1.1** The system shall grant access to users with a valid email and password.  
+**1.1 The system shall grant access to users with a valid email and password.
 **1.2** The system shall deny access to users with an invalid email and password.  
 **1.3** The system shall allow a user to create a project by specifying an id, a title and a description.  
 **1.4** The system shall display an error message when a user attempts to create a project with invalid input.  
