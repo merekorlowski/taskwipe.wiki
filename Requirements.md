@@ -84,7 +84,7 @@ This requirement will be met by using load testing (in particular related to str
 
 ### 3.3 Usability
 #### 3.3.1 Design Point of View
-In order to ensure a good usability of the system, the interface of the application will be designed using Nielsen’s heuristics. Also, sequence diagrams will be designed in order to determine the correct sequence for a given task. This will reduce the number of clicks required to complete a given task. For this type of requirement in particular, we will need to be in constant communication with the customer in order to propose to them mockups of the potential future system and hear their feedback and apply it in the next iteration,
+In order to ensure a good usability of the system, the interface of the application will be designed using Nielsen’s heuristics. Also, sequence diagrams will be designed in order to determine the correct sequence for a given task. This will reduce the number of clicks required to complete a given task. For this type of requirement in particular, we will need to be in constant communication with the customer in order to propose to them mockups of the potential future system and hear their feedback and apply it in the next iteration.
 
 #### 3.3.2 Testing Point of View
 For the purpose of usability testing, a scorecard system will be used. We will ask evaluators(these could be stakeholders or even friends / colleagues) to undergo the critical scenarios outlined above. Upon completion they will be given a score card comprising of the 10 heuristics principles as outlined above and an option to grade how well the system satisfies the principle. The lowest possible score will be 1 and the highest possible score will be 5. Feedback will be obtained for any principle for which the system scores less than a 4 and appropriate changes will be made. 
@@ -103,6 +103,7 @@ This is primarily concerned with ensuring that users presenting valid credential
 In order to ensure that the system can scale when under too much load, a load balancer will be used to create a new node when the CPU becomes too high. Also, the same API endpoints will be called from the different types of clients (i.e. desktop, mobile). This will allow more flexibility when introducing new types of devices or when modifying how the APIs handle the requests. Another design principle to be used is modularity. This will reduce the amount of changes needed to the code when configuring the server to handle more users.
 
 #### 3.5.2 Testing Point of View
+Testing the scalability wise, we haven't figured out which software to use yet in order to test this aspect. What we will know though is that we will have to test under low loads and high loads. The low load will ensure that the system functions as intended. The high load ensures the system can support many users using the system at the same time. We will carry it out by simulating multiple users logged in and using the system. We will be taking note of the change of performance in function of the user traffic.
 
 ### 3.6 Data Integrity
 #### 3.6.1 Design Point of View
