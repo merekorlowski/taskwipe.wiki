@@ -83,7 +83,7 @@ This requirement will be met by using load testing (in particular related to str
 
 ### 3.3 Usability
 #### 3.3.1 Design Point of View
-In order to ensure a good usability of the system, the interface of the application will be designed using Nielsen’s heuristics. Also, sequence diagrams will be designed in order to determine the correct sequence for a given task. This will reduce the number of clicks required to complete a given task. 
+In order to ensure a good usability of the system, the interface of the application will be designed using Nielsen’s heuristics. Also, sequence diagrams will be designed in order to determine the correct sequence for a given task. This will reduce the number of clicks required to complete a given task. For this type of requirement in particular, we will need to be in constant communication with the customer in order to propose to them mockups of the potential future system and hear their feedback and apply it in the next iteration,
 
 #### 3.3.2 Testing Point of View
 For the purpose of usability testing, a scorecard system will be used. We will ask evaluators(these could be stakeholders or even friends / colleagues) to undergo the critical scenarios outlined above. Upon completion they will be given a score card comprising of the 10 heuristics principles as outlined above and an option to grade how well the system satisfies the principle. The lowest possible score will be 1 and the highest possible score will be 5. Feedback will be obtained for any principle for which the system scores less than a 4 and appropriate changes will be made. 
