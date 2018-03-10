@@ -3,6 +3,7 @@ Once a user story is established, it is converted into a task and assigned to a 
 
 ### Task -> Coded/Tested
 The task is then coded and tested using unit tests and integration tests. Also, the code must be commented using the JSDoc commenting format.  
+
 **Note:** Please merge your local branch with the latest code from the dev branch before testing the new code.
 
 ### Pull Request / Code Review
