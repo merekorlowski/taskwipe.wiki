@@ -1,1 +1,17 @@
-The mockups are saved on a Google drive. Click <a href="https://drive.google.com/drive/u/0/folders/1RIAwqSX8Z_d08e4mFhaQcLlm61V0cSh_" target="_blank">here</a> to view.
+## Login
+![](https://github.com/merekorlowski/taskwipe/blob/master/resources/images/mockups/v1/login_page.png)
+
+## Tasks
+![](https://github.com/merekorlowski/taskwipe/blob/master/resources/images/mockups/v1/tasks_page.png)
+
+## Edit Task
+![](https://github.com/merekorlowski/taskwipe/blob/master/resources/images/mockups/v1/edit_task.png)
+
+## Create Task
+![](https://github.com/merekorlowski/taskwipe/blob/master/resources/images/mockups/v1/tasks_page_add_task.png)
+
+## Projects
+![](https://github.com/merekorlowski/taskwipe/blob/master/resources/images/mockups/v1/projects_page.png)
+
+## Schedule
+![](https://github.com/merekorlowski/taskwipe/blob/master/resources/images/mockups/v1/schedule_page.png)
