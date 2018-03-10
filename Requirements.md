@@ -66,7 +66,7 @@
 ### 3.1 Performance
 
 #### 3.1.1 Design Point of View
-From a design point of view, the performance of the system will be optimized by minimizing code complexity, and by ensuring the efficiency of SQL queries.
+From a design point of view, the performance of the system will be optimized by minimizing code complexity, and by ensuring the efficiency of SQL queries. We will also try to use as few components as possible in a given page, to reduce the the amount of data being loaded every time. The less data being loaded every time, the faster the page loads and the les processing power is needed. Our goal is to keep the interface simple to increase both usability and performance.
 
 #### 3.1.2 Testing Point of View
 The aim of this test is to ensure stability and responsiveness of the system with varying amount of load which in this case is defined by the number of active users and number of API requests in a specified time frame. To simulate this, we will be using a framework for testing known as Artillery. Artillery provides us with a load testing toolkit which we can use to exercise the various methods. The results will provide us with an analysis of the system with regards to stability and responsiveness. As an example , we can use Artillery to simulate 2 users simultaneously requesting their activity calendar and N users simultaneously requesting their activity calendar. By comparing the resulting time taken from these two scenarios we can determine how well the system performs under load.
@@ -102,12 +102,10 @@ This is primarily concerned with ensuring that users presenting valid credential
 In order to ensure that the system can scale when under too much load, a load balancer will be used to create a new node when the CPU becomes too high. Also, the same API endpoints will be called from the different types of clients (i.e. desktop, mobile). This will allow more flexibility when introducing new types of devices or when modifying how the APIs handle the requests. Another design principle to be used is modularity. This will reduce the amount of changes needed to the code when configuring the server to handle more users.
 
 #### 3.5.2 Testing Point of View
-For this requirement we will once again be using incremental loading. We will be observing response time, transition time and time to complete critical scenarios with varying amount of load(number of virtual users and number of API requests).
-
 
 ### 3.6 Data Integrity
 #### 3.6.1 Design Point of View
 In order to ensure data integrity, all user input will be fully validated before being sent to the server. This will be handled by the pages controller. Once the data reaches the server, it will once again be validated to ensure that there is no corruption during communication. 
 
 #### 3.6.2 Testing Point of View
-The testing plan for this requirement is ensuring users input data that is valid and testing retrieved data with  expected data to ensure there is a match. Example of data validation will be ensuring forms can't be submitted with missing fields and forbidden characters can't be included in certain fields. 
+The testing plan for this requirement is ensuring users input data corresponds to the retrieved data from the database at all times. Also, validation of data inputs to the system will be tested. Data values which will be stored in the database, will passed as a parameter to the test cases. The test cases will check for the correctness of these data by comparing the stored data with the passed parameters.
