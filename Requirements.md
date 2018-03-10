@@ -1,21 +1,26 @@
 ## 1 Functional
 **1.1** The system shall grant access to users with a valid email and password.  
 **1.2** The system shall deny access to users with an invalid email and password.  
-**1.3** The system shall allow a user to create a project by specifying a id, title and description.  
-**1.4** The system shall allow a user to create a task by specifying a id,  title, a priority level, assignee and an associated project.  
-**1.5** The system shall allow a user to modify a task.  
-**1.6** The system shall allow a user to mark a task as complete.  
-**1.7** The system shall allow a user to enter a time log to a task.  
-**1.8** The system shall allow a user to view a weekly calendar of time spent on tasks.  
-**1.9** The system shall allow a user to add a deadline to a task.  
-**1.10** The system shall allow a user to add comments to a task.  
-**1.11** The system shall, upon request, display all of the tasks assigned to a user.  
-**1.12** The system shall allow a user to view their tasks as a list.  
-**1.13** The system shall indicate which tasks have expired deadlines using a color code.  
-**1.14** The system shall allow a user to sort tasks by their deadlines.  
-**1.15** The system shall allow an administrator to assign a task to a user.  
-**1.16** The system shall allow a user to modify a deadline to a task.  
-**1.17** The system shall allow a user to delete a task.  
+**1.3** The system shall allow a user to create a project by specifying an id, a title and a description.  
+**1.4** The system shall display an error message when a user attempts to create a project with invalid input.  
+**1.5** The system shall allow a user to create a task by specifying an id, a title, a priority level, an assignee and an associated project.  
+**1.6** The system shall display an error message when a user attempts to create a task with invalid input.  
+**1.7** The system shall allow a user to modify a task.  
+**1.8** The system shall display an error message when a user attempts to modify a task with invalid input.  
+**1.9** The system shall allow a user to mark a task as complete.  
+**1.10** The system shall allow a user to enter a time log to a task with a start time and an end time.  
+**1.11** The system shall display an error message when a user attempts to enter a time log with invalid inputs.  
+**1.12** The system shall allow a user to view a weekly calendar of time spent on tasks.  
+**1.13** The system shall allow a user to add a deadline to a task.  
+**1.14** The system shall allow a user to add comments to a task.  
+**1.15** The system shall display an error message when a user attempts to enter an invalid comment.  
+**1.16** The system shall allow a user to view all of the tasks assigned to them.  
+**1.17** The system shall allow a user to view their tasks as a list.  
+**1.18** The system shall indicate which tasks have expired deadlines using a color code.  
+**1.19** The system shall allow a user to sort tasks by their deadlines.  
+**1.20** The system shall allow an administrator to assign a task to a user.  
+**1.21** The system shall allow a user to modify the deadline of a task.  
+**1.22** The system shall allow a user to delete a task.  
 
 
 ## 2 Non-functional
