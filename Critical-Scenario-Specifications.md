@@ -1,4 +1,5 @@
 ## 1 Login to the system
+View the mockup login page [here]().  
 
 **Actor:** User  
 **Precondition:** A user is logged in and on the Login Page  
