@@ -1,4 +1,4 @@
-**View the related mockups for the scenarios [here](https://github.com/merekorlowski/taskwipe/wiki/Mockups).**  
+#### View the related mockups for the scenarios [here](https://github.com/merekorlowski/taskwipe/wiki/Mockups). 
 ## 1 Login to the system
 
 **Actor:** User  
