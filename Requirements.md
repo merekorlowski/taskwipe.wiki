@@ -102,10 +102,12 @@ This is primarily concerned with ensuring that users presenting valid credential
 In order to ensure that the system can scale when under too much load, a load balancer will be used to create a new node when the CPU becomes too high. Also, the same API endpoints will be called from the different types of clients (i.e. desktop, mobile). This will allow more flexibility when introducing new types of devices or when modifying how the APIs handle the requests. Another design principle to be used is modularity. This will reduce the amount of changes needed to the code when configuring the server to handle more users.
 
 #### 3.5.2 Testing Point of View
+For this requirement we will once again be using incremental loading. We will be observing response time, transition time and time to complete critical scenarios with varying amount of load(number of virtual users and number of API requests).
+
 
 ### 3.6 Data Integrity
 #### 3.6.1 Design Point of View
 In order to ensure data integrity, all user input will be fully validated before being sent to the server. This will be handled by the pages controller. Once the data reaches the server, it will once again be validated to ensure that there is no corruption during communication. 
 
 #### 3.6.2 Testing Point of View
-The testing plan for this requirement is ensuring users input data corresponds to the retrieved data from the database at all times. Also, validation of data inputs to the system will be tested. Data values which will be stored in the database, will passed as a parameter to the test cases. The test cases will check for the correctness of these data by comparing the stored data with the passed parameters.
+The testing plan for this requirement is ensuring users input data that is valid and testing retrieved data with  expected data to ensure there is a match. Example of data validation will be ensuring forms can't be submitted with missing fields and forbidden characters can't be included in certain fields. 
