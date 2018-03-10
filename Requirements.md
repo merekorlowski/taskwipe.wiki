@@ -49,7 +49,7 @@
 **2.4.2** The system shall be accessed only through the University of Ottawa Virtual Private Network (VPN).  
 **2.4.3** The system shall allow user passwords to be stored in a hashed format.  
 **2.4.4** The system shall only accept passwords that contain both letters and numbers.  
-**2.4.5** The system shall only accept passwords with a minimum of 5 characters.  
+**2.4.5** The system shall only accept passwords with a minimum of 7 characters.  
 **2.4.6** The system shall encrypt the communication between servers by using an HTTPS connection.   
 
 ### 2.5 Scalability
@@ -60,7 +60,8 @@
 ### 2.6 Data Integrity
 **2.6.1** The system shall present accurate and consistent data.  
 **2.6.2** The system shall ensure the validation of data inputs.  
-**2.6.3** The system shall ensure the storage of data as intended and upon later retrieval, ensure the data is the same as it was when it was originally recorded.
+**2.6.3** The system shall ensure the storage of data as intended.
+**2.6.4** The system shall ensure the data is the same as it was originally recorded when retrieving it.
 
 ## 3 Design and Testing Point of View
 ### 3.1 Performance
