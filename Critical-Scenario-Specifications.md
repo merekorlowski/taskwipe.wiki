@@ -40,7 +40,8 @@
 ## 2 Creating a Task
 **Actor:** User  
 **Precondition:** A user is logged in and on the Tasks Page with an existing project already created.  
-**Note:** In the scenario an existing project has not been created . the user must first of all perform the sequence described in Creating a Project below
+**Note:** If in the scenario an existing project has not been created, the user must first complete the sequence described in [Creating a Project](#creating-a-project) below.  
+
 **Requirements Covered:** 1.3, 1.4  
 **Sequence:**  
 1. The user clicks on the "create task" button.  
